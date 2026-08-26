@@ -1,1 +1,151 @@
-@import "tailwindcss";
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1em;
+}
+
+:root {
+
+    --txt:#F5EFE6;
+    --amarelo: #f8f82f;
+    --f:#0e0d0d;
+}
+
+html, body {
+    display: flex;
+    flex-flow: column;
+    min-height: 100vh;  
+    background-color: #0e0d0d; 
+}
+
+
+
+
+.cabecalho {
+    background-color: black;
+    background-position: center;
+    background-size: cover;
+    height: 700px;   
+}
+
+.cabecalho .txt {
+    margin-top: 300px;
+    width: 50%;
+    color: white;
+    padding: 10px;
+   
+}
+
+.cabecalho .txt h1 {
+    font-size: 2.3em;
+}
+
+.cabecalho .txt h1 span {
+    color: #f8f82f;
+}
+
+.cabecalho .txt p {
+    margin-top: 10px;
+    padding: 5px;
+    color: gray;
+    border-left: 1px solid  #f8f82f;
+}
+
+.cabecalho .txt button {
+    margin: 7px;
+    padding: 10px;
+    width: 150px;
+    color: #f8f82f;
+    cursor: pointer;
+    background-color: black;
+    border: 1px solid  #f8f82f;
+    text-transform: capitalize;
+    font-weight:bold;
+   
+    
+}
+.cabecalho div.menu {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    cursor: pointer;
+    color: black;
+    background-color:#0e0d0d;
+    z-index: 4;
+}
+
+
+.cabecalho div.semicab {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+     padding: 10px;
+    
+}
+
+.cabecalho div.semicab  {
+    color: white;
+    font-size: 1.3em;
+   
+}
+
+
+.cabecalho div.semicab div svg {
+    font-size: 2em;
+    color:white;
+}
+
+.mostra {
+    
+     
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: flex-end;
+    align-items: center;   
+    color: var(--txt); 
+}
+.mostra div {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    margin: 4px; 
+}
+.mostra div:hover {
+    background-color:black;  
+}
+
+.mostra div { 
+    padding: 10px;
+    text-transform: capitalize;
+    font-weight: bold;
+    margin-right: 10px;
+}
+.fecha {
+    display: none;
+}
+
+main {
+    flex: 1; 
+    margin-top: 50px; 
+     
+    
+}
+
+section {
+    margin: 0 auto;
+    width: 90vw;
+}
+
+main section h1.cole {
+    font-size: 1.8em;
+    margin-bottom: -20px;
+    color: white;
+     
+}
+
+

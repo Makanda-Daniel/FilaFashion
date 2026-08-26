@@ -1,0 +1,31 @@
+footer {
+    background-color:black;
+    color: white;
+    border-top: 1px solid var(--amarelo);
+}
+
+
+footer article {padding: 5px;}
+footer div{
+    margin: 5px;
+    color: white;
+}
+footer div h1.ffa {
+     color: var(--amarelo);
+
+}
+footer div h1 {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    font-weight: normal;
+   
+}
+ul li {
+    list-style-type: none;
+}
+
+footer p {
+    text-align: center;
+    color:white;
+    font-size: 1.2em;
+}

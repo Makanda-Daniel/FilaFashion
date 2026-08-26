@@ -1,0 +1,46 @@
+main div.ff {
+    background-color: black;
+    padding: 10px;
+    margin-bottom: 90px;
+   
+}
+
+article.fila {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-items: start;
+    padding: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+article.fila:hover {
+    background-color: var(--f);
+    transition: 1s;
+    border-radius: 7px;
+   border-left: 1px solid var(--amarelo);
+}
+
+
+article.fila div {
+    color: white;
+    margin: 5px;
+    text-align: left;
+}
+
+article.fila div svg {
+    font-size: 3em;
+    background-color:var(--f);
+    padding: 5px;
+    border-radius: 7px;
+    color: var(--amarelo);
+    
+}
+
+article.fila div h3 {
+    font-size: 1.2em;
+}
+
+ p {
+    color: gray;
+}

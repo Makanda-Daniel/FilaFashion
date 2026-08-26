@@ -1,0 +1,32 @@
+section h1 {
+    font-size: 1.8em;
+    color: white;
+    margin-bottom: 10px;
+}
+section div.h {
+    position: relative;
+}
+
+section div.v {
+    background-color: rgb(197, 112, 112);
+    height: 400px;
+    overflow: hidden;   
+}
+
+section div.v div {
+    display: flex;
+}
+
+section div.v div div.card {
+    display: flex;
+    flex: 0 0 100%;
+    min-width: 0;
+    
+}
+
+section div.v div div.card img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+}
+

@@ -1,0 +1,43 @@
+section div.h {
+    position: relative;
+}
+
+section div.v {
+    background-color: rgb(197, 112, 112);
+    height: 400px;
+    overflow: hidden;   
+}
+
+section div.v div {
+    display: flex;
+}
+
+section div.v div div.card {
+    display: flex;
+    flex: 0 0 100%;
+    min-width: 0;
+}
+
+section div.v div div.card img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+}
+
+section div.v button.le {
+    position: absolute;
+    top: 50%;
+    left: 2;
+    transform: translateY(-50%);
+    border-radius: 100%;
+    z-index: 1;
+}
+
+section div.v button.ri {
+    position: absolute;
+    top: 50%;
+    right: 2;
+    transform: translateY(-50%);
+    border-radius: 100%;
+    z-index: 1;
+}
