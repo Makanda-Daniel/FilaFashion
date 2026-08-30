@@ -18,19 +18,20 @@ article.destaque {
 
 article.destaque div.card {
     border: 1px solid;
+    border-radius: 5px;
     padding: 10px;
-    margin: 5px;
+    margin: 1.5px;
     height: 400px;
     background-color:black;
 }
 
 article.destaque div.card div.fift {
-    background-color: blue;
     height: 83%;
 }
 
 article.destaque div.card div.fift img {
     object-fit: cover;
+    border-radius: 4px;
     height: 100%;
     width: 100%;
 }

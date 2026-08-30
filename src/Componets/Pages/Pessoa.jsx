@@ -37,7 +37,7 @@ function Pessoa () {
     return(
         <main>
           <section>
-            <h1>Vozes da elegância</h1>
+            <h1>Vozes</h1>
             <div className={styles.h}>
             <div className={styles.v} ref={emblaRef} >
                 <div>

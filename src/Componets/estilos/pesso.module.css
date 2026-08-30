@@ -8,8 +8,8 @@ section div.h {
 }
 
 section div.v {
-    background-color: rgb(197, 112, 112);
-    height: 400px;
+    border-radius: 4px;
+    height: 300px;
     overflow: hidden;   
 }
 

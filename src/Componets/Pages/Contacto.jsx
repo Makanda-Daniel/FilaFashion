@@ -10,7 +10,7 @@ function Contacto  () {
                     </p>
                     <p>
                      <p>Entar em contacto</p>
-                    <button className={styles.fb} >facebook</button><br />
+                    <button className={styles.fb} >942242155</button><br />
                     <button>whatsapp</button>
                     </p>
 

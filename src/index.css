@@ -2,7 +2,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box; 
-    font-family: 'Times New Roman', Times, serif;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     font-size: 1em;
 }
 
@@ -31,7 +31,7 @@ html, body {
 }
 
 .cabecalho .txt {
-    margin-top: 300px;
+    margin-top: 50px;   
     width: 50%;
     color: white;
     padding: 10px;
