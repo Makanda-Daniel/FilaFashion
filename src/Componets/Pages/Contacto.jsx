@@ -1,5 +1,15 @@
 import styles from "../estilos/cont.module.css"
 function Contacto  () {
+    
+        const phone = "942242155"
+        const btwh = () => {
+ 
+        window.open(`https://wa.me/${phone}`, "_black")
+    } 
+
+
+  
+
     return(
         <main>
             <section>
@@ -11,7 +21,7 @@ function Contacto  () {
                     <p>
                      <p>Entar em contacto</p>
                     <button className={styles.fb} >942242155</button><br />
-                    <button>whatsapp</button>
+                    <button onClick={btwh} >whatsapp</button>
                     </p>
 
                 </div>

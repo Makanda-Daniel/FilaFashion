@@ -24,10 +24,8 @@ html, body {
 
 
 .cabecalho {
-    background-color: black;
-    background-position: center;
-    background-size: cover;
-    height: 700px;   
+    background: linear-gradient(to top ,#03030333, rgba(0, 0, 0, 0.502)), url("./Componets/Img/filaf.png") center/cover no-repeat;
+    height: 650px;   
 }
 
 .cabecalho .txt {
@@ -142,7 +140,7 @@ section {
 }
 
 main section h1.cole {
-    font-size: 1.8em;
+    font-size: 1.5em;
     margin-bottom: -20px;
     color: white;
      
