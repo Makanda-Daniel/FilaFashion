@@ -7,20 +7,18 @@ function Footer () {
         <footer>
             <article>
             <div>
-                <h1 className={styles.ffa}>filaFashion</h1>
-                <ul>
-                     <li> <FaWhatsappSquare/> </li>
+                fila<span>Fashion</span>
+                <ul className={styles.redes}>
                     <li><FaSquareFacebook/></li>
+                    <li> <FaWhatsappSquare/> </li>
                     <li><FaPhoneSquareAlt/></li>
                 </ul>
             </div>
 
             <div className={styles.ama}>
                 <ul className={styles.amazing}>
-                    <li>Amazing :</li>
-                    <li>whatsapp</li>
-                    <li>facebook</li>
-                    <li>925132789</li>
+                    <li>Ryze IT :</li>
+                    <li>whatsapp / facebook / 925132789</li>
                 </ul>
             </div>
             </article>
@@ -28,7 +26,7 @@ function Footer () {
 
 
 
-            <p>filaFashion 2026 - fornecida pela Amazing</p>
+            <p>filaFashion 2026 - fornecida pela Ryze</p>
            
 
         </footer>

@@ -2,6 +2,11 @@
 import styles from "../estilos/desta.module.css"
 import header from "../Img/header.png"
 function Destaque () {
+
+    const phone = "942242155"
+    const btwh = () => {
+        window.open(`https://wa.me/${phone}`,"_black")
+    }
     return(
         <main>
            <section className={styles.dest}>
@@ -13,7 +18,7 @@ function Destaque () {
                     </div>
                     <p>
                         <h6>Mala da gucci</h6>
-                        <button>saber mais</button>
+                        <button onClick={btwh}>saber mais</button>
                     </p>
                 </div>
 
@@ -23,7 +28,7 @@ function Destaque () {
                     </div>
                     <p>
                         <h6>Mala da gucci</h6>
-                        <button>saber mais</button>
+                        <button onClick={btwh}>saber mais</button>
                     </p>
                 </div>
                

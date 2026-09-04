@@ -57,7 +57,7 @@ function App() {
       <header className="cabecalho">
         <div className="menu">
             <div className="semicab">
-                  <div className="ico">filaFashion</div>
+                  <div className="ico">fila<span>Fashion</span></div>
                   <div onClick={ ()=> setEst(!est)  }> <IoMenu/>  </div>
               </div>
               <div className= {est === true ? "mostra" :  "fecha" }>
@@ -73,7 +73,7 @@ function App() {
           </div><br />
           <div className="txt">
             <h1>Vista-se de <span>Confiança</span>.</h1>
-            <h1>Vista-se de FilaFashion.</h1>
+            <h1>Vista-se de filaFashion.</h1>
             <p>
               Roupa, bolsa, cosméticos e piruca selecionados para quem não segue tendência - cria as suas.
             </p>

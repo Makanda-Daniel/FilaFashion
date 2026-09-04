@@ -3,11 +3,11 @@ import { useCallback,useEffect } from "react"
 import useEmblaCarousel from "embla-carousel-react"
 function Malas () {
         const imagensmala = [
-            "1b.jpg",
-            "2b.jpg",
-            "3b.jpg",
-            "44b.png",
-            "7b.jpg"
+            "bolsa1.jpg",
+            "bolsa22.png",
+            "bolsa3.jpg",
+            "bolsa4.jpg"
+            
         ]
     
         const [emblaRef, emblaApi] = useEmblaCarousel({loop:true, align:"start"})

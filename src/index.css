@@ -38,10 +38,12 @@ html, body {
 
 .cabecalho .txt h1 {
     font-size: 2.3em;
+   
 }
 
 .cabecalho .txt h1 span {
     color: #f8f82f;
+    
 }
 
 .cabecalho .txt p {
@@ -55,9 +57,9 @@ html, body {
     margin: 7px;
     padding: 10px;
     width: 150px;
-    color: #f8f82f;
+    color: black;
     cursor: pointer;
-    background-color: black;
+    background-color: yellow;
     border: 1px solid  #f8f82f;
     text-transform: capitalize;
     font-weight:bold;
@@ -86,8 +88,14 @@ html, body {
 
 .cabecalho div.semicab  {
     color: white;
-    font-size: 1.3em;
-   
+    font-size: 1.3em;  
+}
+.cabecalho div.semicab div.ico {
+    font-weight: 600;
+}
+.cabecalho div.semicab div.ico span {
+    color: yellow;
+    
 }
 
 
@@ -141,7 +149,7 @@ section {
 
 main section h1.cole {
     font-size: 1.5em;
-    margin-bottom: -20px;
+    margin-bottom: -40px;
     color: white;
      
 }
