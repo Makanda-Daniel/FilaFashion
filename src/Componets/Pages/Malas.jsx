@@ -4,7 +4,7 @@ import useEmblaCarousel from "embla-carousel-react"
 function Malas () {
         const imagensmala = [
             "bolsa1.jpg",
-            "bolsa22.png",
+            "bolsa2.jpg",
             "bolsa3.jpg",
             "bolsa4.jpg"
             

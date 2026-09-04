@@ -4,11 +4,10 @@ import useEmblaCarousel from "embla-carousel-react"
 function Vestiario () {
 
     const imagens = [
-        "3r.jpg",
-        "4r.jpg",
-        "5r.jpg",
-        "8r.jpg",
-        "9r.jpg"
+        "roupa1.png",
+        "roupa2.jpg",
+        "roupa3.jpg",
+        "roupa4.jpg"
     ]
 
     const [emblaRef, emblaApi] = useEmblaCarousel({loop:true, align:"start"})

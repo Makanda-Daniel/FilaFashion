@@ -4,11 +4,10 @@ import useEmblaCarousel from "embla-carousel-react"
 function Cosme () {
 
         const imagenscosme = [
-            "c13.jpg",
-            "c3.jpg",
-            "c10.jpg",
-            "c14.jpg",
-            "c11.jpg",
+        "cosmeticos1.webp",
+        "cosmeticos2.jpg",
+        "cosmetico3.jpg",
+        "cosmeticos4.png"
         ]
     
         const [emblaRef, emblaApi] = useEmblaCarousel({loop:true, align:"start"})
