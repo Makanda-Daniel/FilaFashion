@@ -3,9 +3,9 @@ import { useCallback,useEffect } from "react"
 import useEmblaCarousel from "embla-carousel-react"
 function Pessoa () {
      const imagenspessoa = [
-            "pessoa.jpg",
+            "voz1.webp",
             "pessoa1.jpg",
-            "come.png"
+            "voz2.webp",
         ]
     
         const [emblaRef, emblaApi] = useEmblaCarousel({loop:true, align:"start"})

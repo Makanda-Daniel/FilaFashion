@@ -3,6 +3,16 @@ import styles from "../estilos/foot.module.css"
 import { FaPhoneFlip, FaSquareFacebook } from "react-icons/fa6"
 
 function Footer () {
+
+        const fone = "942242155"
+    const btwh = () => {
+        window.open(`https://wa.me/${fone}`,"_black")
+    }
+
+        const phone = "925132789"
+    const wh = () => {
+        window.open(`https://wa.me/${phone}`,"_black")
+    }
     return(
         <footer>
             <article>
@@ -10,7 +20,7 @@ function Footer () {
                 fila<span>Fashion</span>
                 <ul className={styles.redes}>
                     <li><FaSquareFacebook/></li>
-                    <li> <FaWhatsappSquare/> </li>
+                    <li onClick={btwh}> <FaWhatsappSquare/> </li>
                     <li><FaPhoneSquareAlt/></li>
                 </ul>
             </div>
@@ -18,7 +28,7 @@ function Footer () {
             <div className={styles.ama}>
                 <ul className={styles.amazing}>
                     <li>Ryze IT :</li>
-                    <li>whatsapp / facebook / 925132789</li>
+                    <li onClick={wh}>whatsapp / facebook / 925132789</li>
                 </ul>
             </div>
             </article>

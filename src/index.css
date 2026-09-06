@@ -24,7 +24,7 @@ html, body {
 
 
 .cabecalho {
-    background: linear-gradient(to top ,#03030333, rgba(0, 0, 0, 0.502)), url("./Componets/Img/filaf.png") center/cover no-repeat;
+    background: linear-gradient(to top ,#03030333, rgba(0, 0, 0, 0.502)), url("./Componets/Img/filaf.webp") center/cover no-repeat;
     height: 650px;   
 }
 

@@ -12,6 +12,7 @@ main section.dest h1 {
 article.destaque {
      display: grid;
      grid-template-columns: auto auto;   
+      
 }
 
 
@@ -20,6 +21,8 @@ article.destaque div.card {
     border: 1px solid;
     margin: 1.5px;
     height: 300px;
+   
+  
     
 }
 
